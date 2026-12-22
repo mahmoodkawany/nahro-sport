@@ -141,8 +141,8 @@ export function SetupForm() {
 
   return (
     <form onSubmit={submit} className="space-y-4" noValidate>
-      <Field label="رمز الإعداد" error={errors.key} htmlFor="s-key">
-        <Input id="s-key" value={key} onChange={(e) => setKey(e.target.value)} dir="ltr" className="text-right font-mono" autoComplete="off" aria-invalid={!!errors.key} />
+      <Field label="رمز الإعداد" error={errors.key} hint="يمكنك كتابته بالأحرف الكبيرة أو الصغيرة، مع الشرطات أو بدونها" htmlFor="s-key">
+        <Input id="s-key" value={key} onChange={(e) => setKey(e.target.value)} dir="ltr" className="text-right font-mono uppercase" autoComplete="off" autoCapitalize="characters" spellCheck={false} placeholder="NS-XXXX-XXXX-XXXX-XXXX" aria-invalid={!!errors.key} />
       </Field>
       <Field label="الاسم" error={errors.name} htmlFor="s-name">
         <Input id="s-name" value={name} onChange={(e) => setName(e.target.value)} autoComplete="name" aria-invalid={!!errors.name} />
