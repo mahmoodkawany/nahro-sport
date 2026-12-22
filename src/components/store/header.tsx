@@ -104,7 +104,7 @@ export function Header({
             <Menu className="size-6" />
           </button>
 
-          <Link href="/" className="flex h-9 shrink-0 items-center sm:h-11" aria-label={`${storeName} — الرئيسية`}>
+          <Link href="/" className="flex h-11 shrink-0 items-center sm:h-[54px]" aria-label={`${storeName} — الرئيسية`}>
             {logoUrl ? (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={logoUrl} alt={storeName} className="h-full w-auto" />

@@ -112,13 +112,13 @@ function BrandBackdrop({ logoMark, compact, reduce }: { logoMark: string; compac
         }}
       />
       <motion.div
-        className="bg-sweep absolute top-[-30%] left-[-25%] h-[160%] w-[38%] -rotate-[28deg] rounded-[48px] opacity-90"
+        className="bg-sweep absolute top-[-30%] left-[-62%] h-[160%] w-[58%] -rotate-[28deg] rounded-[48px] opacity-90 sm:left-[-25%] sm:w-[38%]"
         initial={reduce ? undefined : { x: "-30%", opacity: 0 }}
         animate={reduce ? undefined : { x: 0, opacity: 0.9 }}
         transition={{ duration: 1.1, ease }}
       />
       <motion.div
-        className="absolute top-[-30%] left-[8%] h-[160%] w-[7%] -rotate-[28deg] rounded-full bg-white/[0.06]"
+        className="absolute top-[-30%] left-[-6%] h-[160%] w-[7%] -rotate-[28deg] rounded-full bg-white/[0.06] sm:left-[8%]"
         initial={reduce ? undefined : { x: "-60%", opacity: 0 }}
         animate={reduce ? undefined : { x: 0, opacity: 1 }}
         transition={{ duration: 1.2, delay: 0.15, ease }}

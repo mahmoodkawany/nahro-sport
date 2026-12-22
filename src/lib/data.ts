@@ -77,6 +77,16 @@ export const getMenu = cache(async (location: "header" | "footer"): Promise<NavL
       .order("created_at"),
   ]);
   const links: NavLink[] = [];
+  if (!data && location === "header") {
+    return [
+      { label: "الرئيسية", href: "/", newTab: false, kind: "home" },
+      { label: "المنتجات", href: "/products", newTab: false, kind: "products" },
+      { label: "الأقسام", href: "/categories", newTab: false, kind: "categories" },
+      { label: "العروض", href: "/products?sale=1", newTab: false, kind: "offers" },
+      { label: "من نحن", href: "/about", newTab: false, kind: "about" },
+      { label: "تواصل معنا", href: "/contact", newTab: false, kind: "contact" },
+    ];
+  }
   type Row = MenuLink & { label: string; open_new_tab: boolean };
   for (const r of (data ?? []) as unknown as Row[]) {
     const href = menuHref(r);
