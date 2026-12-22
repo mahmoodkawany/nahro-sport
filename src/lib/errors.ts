@@ -36,6 +36,7 @@ const known: [RegExp, string | ((m: RegExpMatchArray) => string)][] = [
   [/rate limit|too many requests/i, "محاولات كثيرة. انتظر قليلاً ثم حاول مجدداً."],
   [/payload too large|exceeded the maximum allowed size/i, "حجم الصورة كبير جداً (الحد 10 ميغابايت)."],
   [/mime type|invalid_mime/i, "نوع الملف غير مدعوم. استخدم صورة JPG أو PNG أو WEBP."],
+  [/requires a WHERE clause/i, "حدث خطأ في الخادم أثناء الحفظ. أبلغ الدعم الفني."],
   [/Failed to fetch|NetworkError|network/i, "تعذّر الاتصال. تحقق من الإنترنت وحاول مجدداً."],
 ];
 

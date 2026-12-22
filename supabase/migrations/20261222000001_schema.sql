@@ -113,7 +113,7 @@ begin
   v_uid := public._upsert_staff_account(v_email, p_password, left(trim(coalesce(p_name, '')), 80));
   insert into public.admin_users (user_id, email, display_name, role_id)
   values (v_uid, v_email, left(trim(coalesce(p_name, '')), 80), 'owner');
-  delete from public.setup_key;
+  delete from public.setup_key where key is not null; -- the API refuses DELETE without WHERE
   return true;
 end $$;
 

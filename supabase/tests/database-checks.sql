@@ -1,4 +1,5 @@
 \set ON_ERROR_STOP 0
+-- note: Supabase blocks DELETE/UPDATE without WHERE for API calls (safeupdate); functions must always filter
 insert into public.setup_key values ('KEY-123');
 -- visitor
 set role anon;
